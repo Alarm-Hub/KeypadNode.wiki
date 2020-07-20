@@ -1,1 +1,1 @@
-Welcome to the DoorManager wiki!
+[API](API)
