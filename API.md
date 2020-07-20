@@ -11,6 +11,9 @@
 /gate/close
     closes the gate
 
+/lamp
+    returns the status of the lamp
+
 /lamp/on
     turns the light on
 
