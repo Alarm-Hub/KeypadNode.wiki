@@ -2,21 +2,21 @@
 /version
     returns the application version
 
-/gate/open
+/gate/{}/open
     opens the gate
 
-/gate/stop
+/gate/{}/stop
     stops the gate
 
-/gate/close
+/gate/{}/close
     closes the gate
 
-/lamp
+/relais/{}
     returns the status of the lamp
 
-/lamp/on
+/relais/{}/on
     turns the light on
 
-/lamp/off
+/relais/{}/off
     turns the light off
 ```
